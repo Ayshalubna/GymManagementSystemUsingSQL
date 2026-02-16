@@ -24,4 +24,5 @@
 # #HTML #CSS #MySQL #VTU #DBMS #Bootstrap #PHP<br>
 
 MIT License<br>
-Copyright © 2022 Sharfuddin-Shariff, Nida-Samreen 
+Copyright © 2024 Ayesha Lubna 
+
